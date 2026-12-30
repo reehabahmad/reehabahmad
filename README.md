@@ -1,9 +1,4 @@
-<a href="https://reehabahmad.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="banner-light.svg" width="100%" alt="Reehab Ahmad, biomedical engineer turned neural engineer">
-  </picture>
-</a>
+[![Reehab Ahmad, biomedical engineer turned neural engineer](https://reehabahmad.github.io/og.png)](https://reehabahmad.github.io)
 
 I build neural decoders, brain-computer interfaces and the hardware underneath.
 
