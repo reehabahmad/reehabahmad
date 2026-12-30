@@ -1,24 +1,17 @@
-[![Reehab Ahmad, biomedical engineer turned neural engineer](https://reehabahmad.github.io/og.png)](https://reehabahmad.github.io)
+<a href="https://reehabahmad.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+    <img src="banner-light.svg" width="100%" alt="Reehab Ahmad, biomedical engineer turned neural engineer">
+  </picture>
+</a>
 
 I build neural decoders, brain-computer interfaces and the hardware underneath.
 
-```python
-while curious:
-    listen(brain, muscles)      # EEG, EMG
-    decode(in_real_time=True)   # Ruten Inc.
-    question(posture, balance)  # University of Sharjah
+### What I've built
 
-return "where life takes me"
-```
-
-**Start here**
-
-- [Moving a robotic hand with three EEG channels](https://reehabahmad.github.io/work/motor-imagery-bci/) ([code](https://github.com/reehabahmad/BCI-controlled-robotic-hand-for-motor-impaired-individuals-))
+- [Moving a robotic hand with three EEG channels](https://reehabahmad.github.io/work/motor-imagery-bci/)
 - [How posture changes brain–muscle coupling](https://reehabahmad.github.io/work/corticomuscular-coherence/)
+- [Brain networks under sensory challenge](https://reehabahmad.github.io/work/eeg-connectivity-balance/)
 - [A mouthguard that notices you grinding](https://reehabahmad.github.io/work/smart-occlusal-splint/)
 
-**Works with** Python, MATLAB, C/C++, MNE, Lab Streaming Layer, PsychoPy, Raspberry Pi, STM32
-
-**Open to** PhD positions and neurotechnology roles
-
-[Website](https://reehabahmad.github.io) · [LinkedIn](https://www.linkedin.com/in/reehab-ahmad) · [Email](mailto:reehabahmadr04@gmail.com)
+[The rest is on my website](https://reehabahmad.github.io) · [LinkedIn](https://www.linkedin.com/in/reehab-ahmad) · [Email](mailto:reehabahmadr04@gmail.com)
